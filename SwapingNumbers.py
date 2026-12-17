@@ -1,23 +1,19 @@
-#Get user input
-num1=int(input("Enter number a:"))
-num2=int(input("Enter number b:"))
-num3=int(input("Enter number c:"))
 
-#Get the order(eg.c,b,a or c,a,b)
-order=input("Enter the order:")
+# Types of Events in Probability
 
-#Make condition
+p = float(input("Enter the probability of an event: "))
 
-if order=="a,b,c":
-    numbers=num1,num2,num3
-elif order=="c,b,a":
-    numbers=num3,num2,num1
-elif order=="c,a,b":
-    numbers=num3,num1,num2
-elif order=="a,c,b":
-    numbers=num1,num3,num2
-elif order=="b,c,a":
-    numbers=num2,num3,num1
-elif order=="b,a,c":
-    numbers=num2,num1,num3
-print(numbers)
+if p < 0 or p > 1:
+    print("Invalid Probability")
+
+elif p == 0:
+    print("Type of Event: Impossible Event")
+
+elif p == 1:
+    print("Type of Event: Certain Event")
+
+else:
+    print("Type of Event: Random Event")
+
+    if p == 0.5:
+        print("It is an equally likely event")
